@@ -1,5 +1,5 @@
 # Natomanga scraper
-Simple python web scraper that extracts popular manga latest manga from [Natomanga](https://wwww.natomanga.com).
+Simple python web scraper that extracts popular manga latest manga from [Natomanga](https://www.natomanga.com).
 
 Installation
 1. Clone repository:
